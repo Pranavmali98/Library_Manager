@@ -1,0 +1,12 @@
+{
+    "25": {
+        "title": "English",
+        "author": "Pranav",
+        "isbn": "25",
+        "year": "2025",
+        "available": true,
+        "borrowed_by": null,
+        "due_date": null,
+        "date_added": "2026-02-18"
+    }
+}
